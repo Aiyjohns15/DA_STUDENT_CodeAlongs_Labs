@@ -27,11 +27,23 @@ fill it in before you run the file again.
 print('----- 1. Setup: A Class and Its Objects -----')
 # TODO: define SupplyItem with __init__ storing name, count,
 # department
-
+class SupplyItem:
+    def __init__(self, name, count, department):
+        self.name = name
+        self.count = count
+        self.department = department
+    
+    
 
 # TODO: create a list called supplies with 4 SupplyItem objects
 # of your own choosing
 
+supplies = [
+    SupplyItem("Ink", 12,"Office"),
+    SupplyItem("Pens", 50, "Office"),
+    SupplyItem("Paper", 25, "Office"),
+    SupplyItem("Staples", 17, "Office")
+    ]
 
 # ===== 2. Search 1: Linear Scan =====
 # Write a function that checks each item one at a time until it finds the one
@@ -40,8 +52,14 @@ print('----- 2. Search 1: Linear Scan -----')
 # TODO: define find_by_name_linear(supplies, name) that loops over
 # supplies and returns the item whose .name matches, or None if
 # nothing matches
+def find_by_name_linear(supplies, name):
+    for item in supplies:
+        if item.name == name:
+            return item
+    return None
 
-
+found = find_by_name_linear(supplies, "Pens")
+print(found.name, found.count)
 # TODO: call it looking for "Tape", then print the result's name
 # and count
 
