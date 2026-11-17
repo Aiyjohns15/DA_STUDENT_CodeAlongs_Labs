@@ -32,13 +32,45 @@ SUBMIT
 # Use your own class from Day 15's lab - your batch should be full of YOUR
 # objects, not a shared template's.
 
+<<<<<<< HEAD
+=======
+import random
+class LibraryTool:
+    def __init__(self, tool_name, quantity_available, requires_inspection) :
+        self.tool_name = tool_name
+        self.quantity_available = quantity_available
+        self.requires_inspection = requires_inspection
+
+
+    def is_available(self):
+        return self.quantity_available > 0
+
+def make_batch(size):
+        tools = []
+        for i in range(size):
+            tools.append(LibraryTool(f"Tool{i}", random.randint(0,5), random.choice([True, False])))
+        return tools
+
+small_batch = make_batch(10)
+medium_batch = make_batch(1000)
+large_batch = make_batch(100000)
+>>>>>>> 6bd0d99 (removed spaces)
 # TODO: Generate Batches of Your Own Day 15 Class at Three Sizes (10, 1,000, and 100,000)
 
 # ===== Step 2: Write Two Searches Over That Batch - a Linear Scan and a Dict Lookup - and Confirm They Agree =====
 # Same two functions Day 16's lecture wrote over SupplyItem - now over your
 # own class and a much bigger batch.
 
+<<<<<<< HEAD
 # TODO: Write Two Searches Over That Batch - a Linear Scan and a Dict Lookup - and Confirm They Agree
+=======
+def build_lookup(tools):
+    return{tool.tool_name: tool for tool in tools}
+
+lookup = build_lookup(large_batch)
+print(find_by_name_linear(large_batch, "Tool99999").tool_name)
+print(lookup.get("Tool99999").tool_name)
+>>>>>>> 6bd0d99 (removed spaces)
 
 # ===== Step 3: Put a Stopwatch on Both Searches at All Three Sizes and Record the Numbers =====
 # Predict the pattern before running: which column should grow as size
