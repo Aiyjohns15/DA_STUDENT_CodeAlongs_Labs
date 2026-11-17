@@ -9,7 +9,6 @@ CHECKINS_FILE = "door_checkins.txt"  # edit the filepath with the data
 with open(DATA_FILE, newline="") as f:
     members = list(csv.DictReader(f))
 
-
 # Step 1: Write `find_linear()` to Return the Member and Its Comparisons
 def find_linear(members, member_id):
     # TODO: assign `comparisons` to 0
@@ -17,6 +16,7 @@ def find_linear(members, member_id):
     # TODO: inside the loop, return row, comparisons on a member_id match
     # TODO: after the loop, return None, comparisons
     comparisons = 0
+<<<<<<< HEAD
     for member in members:
         comparisons += 1
         if row.member_id == member_id:
@@ -24,6 +24,13 @@ def find_linear(members, member_id):
     return None, comparisons    
 
 
+=======
+    for row in members:
+        comparisons +=1 
+        if row["member_id"] == member_id:
+            return row, comparisons
+    return None, comparisons    
+>>>>>>> c9abd11 (updating code along)
 
 row, count = find_linear(members, "M1150")
 print("members in the directory:", len(members))
@@ -55,12 +62,18 @@ for member_id in swipes:
     else:
         print(f"{member_id} | {row['name']} | comparisons ; {comparisons}")
 
-print("swipes:", len(swipes), "| not members:", not_members)
+"""print("swipes:", len(swipes), "| not members:", not_members)
 print("linear total comparisons:", linear_total)
+<<<<<<< HEAD
 print()
 # Step 2, answer 1:
 # The cost of the first 3 swipes are 4, 12, and 27. The sum is 43.
 # The cost for a nonmember is 312
+=======
+"""
+#Step 2, answer 1:
+#
+>>>>>>> c9abd11 (updating code along)
 # Step 2, answer 2:
 # The nonmember swipe costs the most bc the program had to run through the entire list
 

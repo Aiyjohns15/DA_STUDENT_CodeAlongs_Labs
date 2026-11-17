@@ -44,7 +44,7 @@ SUBMIT
 import csv
 #row 1 of csv file = header
 data = [
-    ["Tool+ID", "Status", "Saftey_Check", "Date" ]
+    ["Tool+ID", "Status", "Saftey_Check",  ]
     ["power_drill1", "out of order", "Needs inspection"]
     ["power_drill2", "checked out", ]
     ["flathead1", "checked out"]
