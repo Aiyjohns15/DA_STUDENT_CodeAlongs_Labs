@@ -28,8 +28,7 @@ fill it in before you run the file again.
 # Watch-only demo: the code is already here. Run it and read the output.
 print('----- 1. The Script, Part 1: The Class -----')
 class BoardGame:
-    def __init__(self, title,
-               players_available, category):
+    def __init__(self, title, players_available, category):
         self.title = title
         self.players_available = players_available
         self.category = category
@@ -45,7 +44,7 @@ print('----- 2. The Script, Part 2: The Data -----')
 games = [
     BoardGame("Catan", 3, "Strategy"),
     BoardGame("Uno", 0, "Card"),
-    BoardGame("Chess", 2, "strategy"),
+    BoardGame("Chess", 2, "Strategy"), #Changed casing of strategy
     BoardGame("Sorry!", 4, "Strategy"),
 ]
 
