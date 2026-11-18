@@ -31,14 +31,14 @@ def weekly_hours(lines, emp_id):
 
 print("Rosa Alvarez, weekly hours:", weekly_hours(lines, "E101"))
 
-# Step 1, answer 1:
+# Step 1, answer 1: Rosa worked 40 hours total
 #
 # Step 1, answer 2:
 #
 # Step 1, answer 3:
 #
 
-
+"""
 # Step 2: Trace the ZeroDivisionError Back to the Hand-Typed Staff List
 # TODO: run the file as given; note the last ID that printed
 # TODO: compare every ID in `staff` with the IDs in the CSV
@@ -139,3 +139,4 @@ print(f"TOTAL PAYROLL: ${payroll:,.2f}")
 #
 # Step 4, answer 3:
 #
+"""
