@@ -75,9 +75,26 @@ print(lookup.get("Tool99999").tool_name)
 # ===== Step 3: Put a Stopwatch on Both Searches at All Three Sizes and Record the Numbers =====
 # Predict the pattern before running: which column should grow as size
 # grows, and which should stay roughly flat?
+import time
 
+<<<<<<< HEAD
 # TODO: Put a Stopwatch on Both Searches at All Three Sizes and Record the Numbers
 
+=======
+# TODO: predict first: which time grows with size? Write it here:
+# Prediction: Large would grow in size, medium would saty roughly flat
+def time_i():
+# TODO: make a list of (size, batch) pairs for your three batches
+# TODO: loop over that list: for size, batch in pairs:
+# TODO:   lookup = build_lookup(batch)
+# TODO:   start = time.perf_counter()
+# TODO:   run find_by_name_linear(batch, "NotThere")
+# TODO:   linear_time = time.perf_counter() - start
+# TODO:   time lookup.get("NotThere") the same way, as dict_time
+# TODO:   print(size, linear_time, dict_time)
+# TODO: search for "NotThere" on purpose: a missing name is the worst case
+# TODO: 1.5e-06 in your output means 0.0000015 seconds
+>>>>>>> 562e0a5 (adding changes)
 # ===== Step 4: Answer Your Manager's Question in One Sentence, in Big-O Terms =====
 
 # Your answer:
