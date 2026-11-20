@@ -81,9 +81,10 @@ def summarize_donations(valid_records):
 
         if category not in by_category:
             by_category[category] = {"donations": 0, "pounds": 0.0}
-            by_category[category]["donations"] += 1
-            by_category[category]["pounds"] += pounds
-            total_pounds += pounds 
+        
+        by_category[category]["donations"] += 1
+        by_category[category]["pounds"] += pounds
+        total_pounds += pounds 
     return {"records": len(valid_records), "total_pounds": total_pounds, "by_category": by_category}
 
 # TODO: assign `summary` to summarize_donations(valid)
@@ -136,14 +137,27 @@ for func in [read_donations, validate_donation, summarize_donations, export_summ
 
 # Step 4: Swap In `summarize_by_day()` and Count the Functions You Edited
 def summarize_by_day(valid_records):
+    """Summarize donations by day """
     # TODO: add a one-sentence docstring naming its one job
     # TODO: return the same dict shape, with "by_day" keyed by parts[4]
-    pass
+    by_day = {}
+    total_pounds = 0.0
 
+    for record in valid_records:
+        parts = record.split(",")
+        day = parts[4]
+        pounds = float(parts[3])
 
+        if day not in by_day:
+            by_day[day] = {"donations": 0, "pounds": 0.0}
+        by_day[day]["donations"] += 1
+        by_day[day]["pounds"] += pounds
+        total_pounds += pounds 
 # # TODO: call run_pipeline(DATA_FILE, "donation_summary.json", summarize_by_day)
 # # TODO: replace None with json.load() of "donation_summary.json"
-# reloaded = None
+run_pipeline(DATA_FILE, "donation_summary.json", summarize_by_day)
+with open("donation_summary.json", summarize_by_day):
+    reloaded = None
 
 print("records:", reloaded["records"], "| total pounds:",
     reloaded["total_pounds"])
