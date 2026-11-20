@@ -123,8 +123,7 @@ def run_pipeline(in_path, out_path, summarize):
     return export_summary(summarize(kept), out_path)
 
 
-written = run_pipeline(DATA_FILE, "donation_summary.json",
-                        summarize_donations)
+written = run_pipeline(DATA_FILE, "donation_summary.json", summarize_donations)
 print("wrote", written)
 for func in [read_donations, validate_donation, summarize_donations, export_summary]:
     print(func.__name__ + ":", func.__doc__.splitlines()[0])
