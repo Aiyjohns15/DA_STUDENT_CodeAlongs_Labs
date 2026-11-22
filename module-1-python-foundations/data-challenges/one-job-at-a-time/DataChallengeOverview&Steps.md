@@ -1,10 +1,11 @@
-# Data Challenge: One Job at a Time
+<<<<<<< HEAD
+# Data Challenge: Meet the Objects
 
-**GitBook quest:** [Quest 1.7: One Job at a Time](https://marcylabschool-da.gitbook.io/marcylabschool_da-docs/modules/module-01/quest-07-second-function) (quest runs Days 11-12)
+**GitBook quest:** [Quest 1.8: Meet the Objects](https://marcylabschool-da.gitbook.io/marcylabschool_da-docs/modules/module-01/quest-08-oop) (quest runs Days 13-15)
 
-**Vocabulary from the reading** (use these words in your shareout): `Function`, `Parameter`, `Return Value`, `Accumulator`, `Validation`, `Single-Purpose Function`
+**Vocabulary from the reading** (use these words in your shareout): `Object-Oriented Programming (OOP)`, `Class`, `Object`, `Instance`, `Attribute`, `Method`, `self`, `__init__`, `__str__`, `__repr__`
 
-**Skills assessed:** Functions & Modular Programming, Control Flow & Loops, Documentation (see this lab's own `RUBRIC.md`)
+**Skills assessed:** Object-Oriented Programming, Functions & Modular Programming, Collaboration (see this lab's own `RUBRIC.md`)
 
 **Estimated time:** ~60 minutes per day, across 2 days (15 min intro · 30 min group work · 15 min shareout, each day)
 
@@ -12,41 +13,90 @@
 
 ## Scenario
 
-The Eastside Neighborhood Pantry logs every donation on a laptop at the
-intake table. The coordinator needs a category breakdown for the food bank
-and a JSON copy for the website. An earlier volunteer wrote it all as one
-huge function. Nobody could change one part without breaking the rest.
+A bike-share dispatcher decides each morning where to send help. Vans go
+to stations that are nearly empty or jammed full, and a mechanic goes to
+stations that need one. Their old report kept station names
+and bike counts in two lists, lined up by position. Somebody removed a
+station from one list, and the report has been quietly wrong ever since.
 
 **You will build**
 
-- One function, `validate_donation()`, that returns a verdict and a reason for one record.
-- One function, `summarize_donations()`, with one loop and one dict that totals pounds per category.
-- One function, `export_summary()`, that writes a summary to a JSON file.
-- One function, `run_pipeline()`, that calls the others in order. The summarizer is one of its parameters.
-- A second summarizer, `summarize_by_day()`, that you swap in. You edit nothing else.
-- One docstring on every function, naming its one job in one sentence.
+- Two parallel lists, `names` and `bikes`, that rebuild the broken report.
+- One class, `Station`, with an `__init__` and one method, `needs_restock()`.
+- One list, `fleet`, that holds one `Station` for every record in the file.
+- Two display methods, `__str__()` and `__repr__()`, added to `Station`.
+- One list, `van_list`, of the stations that need bikes, printed two ways.
+=======
+# Data Challenge: Pick the Right Container
+
+**GitBook quest:** [Quest 1.3-1.5: When the Crowd Grows · Pick the Right Container · Make It Survive](https://marcylabschool-da.gitbook.io/marcylabschool_da-docs/modules/module-01/quest-04-data-structures) (quest runs Days 6-8)
+
+**Vocabulary from the reading** (use these words in your shareout): `Input Size`, `Big-O`, `Linear Scan`, `Lookup`, `Data Structure`, `Dictionary`, `Set`, `Serialization`
+
+**Skills assessed:** Algorithmic Complexity (Big-O), Control Flow & Loops, AI Output Validation, Data Structures Selection (see this lab's own `RUBRIC.md`)
+
+**Estimated time:** ~60 minutes per day, across 3 days (15 min intro · 30 min group work · 15 min shareout, each day)
+
+**Submitted once, at the end of Day 3.** The rubric grades all 3 days of this challenge together, so keep everything in one file and keep your earlier days' work visible.
+
+## Scenario
+
+A city transit agency hands you one day of its turnstile tap log. The
+analytics team wants the distinct cards, the repeat riders, and a summary
+file the overnight job can read. Every version you write gets the right
+answer, so you are graded on how much work each one does, counted and not
+timed.
+
+**You will build**
+
+- One function, `scan_for()`, that counts the comparisons a Linear Scan makes.
+- One loop inside a loop that counts every pair of taps.
+- Two parallel lists that count taps per card, and count their own comparisons.
+- One dictionary that maps card ID to tap count, and one set of unique stations.
+- One JSON file, `tap_summary.json`, that you write, reload and check.
+>>>>>>> 0e7819fce6b2e27702fb116e10a4bab1f7bf8d60
 
 *Work in a group of 2-3, but complete and submit your own copy. Collaboration is encouraged, a shared submission isn't.*
 
 ## What Each Day Is For
 
-- **Day 1**: Write a second, single-purpose function that builds the category summary in one loop. Give every function a docstring naming its one job.
-  - *Assessed today: Functions & Modular Programming, Control Flow & Loops, Documentation*
-- **Day 2**: Join read, validate, summarize and export into one pipeline. Then swap in a new summarizer. Edit none of the other functions.
-  - *Assessed today: Functions & Modular Programming, Documentation*
+<<<<<<< HEAD
+- **Day 1**: Reproduce the parallel-list bug and name the stations it gets wrong. Then build a `Station` class and prove two Instances keep their own Attributes.
+  - *Assessed today: Object-Oriented Programming, Functions & Modular Programming, Collaboration*
+- **Day 2**: Add `__str__` and `__repr__`, and find out which one a list uses. Then print the dispatcher's van list once for you and once for them.
+  - *Assessed today: Object-Oriented Programming, Collaboration*
 
 ## Ground Rules
 
-- **Do not use AI to write the code.** This challenge grades Functions & Modular Programming and Control Flow & Loops.
+- **Do not use AI to write the code.** This challenge grades Object-Oriented Programming and Functions & Modular Programming.
 - **Use AI to understand, then check what it says.** The AI Toolkit below shows how.
-- **New here:** Docstrings, and passing a function as an argument. Your docstrings are graded, and on Day 2 the program prints them.
+- **New here:** You are designing something, not tracing it. What gets judged is whether each attribute you keep traces back to a phrase the dispatcher used.
+=======
+- **Day 1**: Count what a Linear Scan costs on 5, 10, 20 and 40 rows. Then say what it and a nested pair loop would cost on 400 rows.
+  - *Assessed today: Algorithmic Complexity (Big-O), Control Flow & Loops*
+- **Day 2**: Count taps per card twice, with two parallel lists and then a Dictionary, and compare the work each one does. Use a Set for the stations.
+  - *Assessed today: Algorithmic Complexity (Big-O), Control Flow & Loops, Data Structures Selection*
+- **Day 3**: Save the summary as JSON and read the error a Set causes. Fix it. Then reload the file and check which types came back.
+  - *Assessed today: Control Flow & Loops, AI Output Validation*
+
+## Ground Rules
+
+- **Do not use AI to write the code.** This challenge grades Algorithmic Complexity (Big-O) and Control Flow & Loops.
+- **Use AI to understand, then check what it says.** The AI Toolkit below shows how.
+- **New here:** Counting the work, not guessing at it. Every search here reports how many records it looked at.
+>>>>>>> 0e7819fce6b2e27702fb116e10a4bab1f7bf8d60
 - **Swap driver and navigator every step.** Whoever is not typing asks the questions.
 
 <details>
 <summary>Working as a pair</summary>
 
-- Before any code, each of you writes the summarizer's contract on paper: Input, Job, Output. Compare your two Job lines before you start.
-- One partner writes `summarize_by_day()` while the other does not look. Then plug it into the pipeline cold.
+<<<<<<< HEAD
+- Each of you drafts an attribute list alone, with the dispatcher's phrase beside each one. Then compare and agree on one.
+- Swap drivers between the two days. On Day 2 the partner who is not typing tells the driver each prediction before anything runs.
+=======
+- Before the Dictionary version, each of you writes down a predicted lookup count on your own. Then compare the two guesses.
+- Swap who types between the parallel-lists version and the Dictionary version. Whoever wrote the slower one defends it in the shareout.
+>>>>>>> 0e7819fce6b2e27702fb116e10a4bab1f7bf8d60
 - Each of you submits your own copy, and has to be able to explain it alone.
 
 </details>
@@ -56,7 +106,11 @@ huge function. Nobody could change one part without breaking the rest.
 <details>
 <summary>Open when you use AI: prompts to try and how to check what comes back</summary>
 
-> **AI techniques you have so far** (taught by Day 11)
+<<<<<<< HEAD
+> **AI techniques you have so far** (taught by Day 13)
+=======
+> **AI techniques you have so far** (taught by Day 6)
+>>>>>>> 0e7819fce6b2e27702fb116e10a4bab1f7bf8d60
 >
 > - **Verify against your own work** *(Module 0)*: Check every AI answer against a hand count, the data file, or a run of your own code.
 > - **Make it explain** *(Module 0)*: Paste real output or a traceback and ask why. Make it predict before you run.
@@ -64,74 +118,159 @@ huge function. Nobody could change one part without breaking the rest.
 > - **How LLMs work** *(Day 5)*: It reads tokens, sees only its context window, stops at a training cutoff, and can answer differently each time.
 > - **Task, Context, Evidence, Output (TCEO)** *(Day 5)*: Say the task, give the context, paste the evidence, and name the output you want.
 > - **One-shot prompting** *(Day 5)*: Show one example of the answer shape you want, taken from a different problem.
+<<<<<<< HEAD
+> - **XML tags** *(Day 12)*: Wrap each part of a long prompt in its own tag, like `<task>` and `<data>`.
+> - **Plan mode** *(Day 12)*: Ask for a plan with no code, fix it and approve it, then write the code yourself.
+> - **Asking for tests and edge cases** *(Day 12)*: Ask which inputs would break it. You decide the right answer for each one.
+> - **Data privacy** *(Day 12)*: Never paste real personal data, passwords or keys. Use made-up rows in the same shape.
+=======
+>>>>>>> 0e7819fce6b2e27702fb116e10a4bab1f7bf8d60
 >
 > The tips below use only these.
 
 Each tip below pairs one skill this challenge grades with one way to use AI on it. Copy the prompt, then do the check. A prompt you never check is just a guess.
 
-**Validate against your own work** (Documentation) · Technique: **Verify against your own work**, you learned this in Module 0
+<<<<<<< HEAD
+**Validate against your own work** (Object-Oriented Programming) · Technique: **Verify against your own work**, you learned this in Module 0
 
 ```text
-Here is one of my functions:
+Here is the dispatcher's request:
+[paste it]
+Here is my attribute list for a Station class:
 [paste it]
 
-Describe its job in one sentence without using the word "and". If you
-cannot, tell me which lines are doing a second job. Do not rewrite it.
+For each attribute, quote the phrase in the request that justifies it.
+Flag any attribute you cannot tie to a phrase. Do not write the class.
 ```
 
-**Check:** Put its sentence next to your own docstring; if they name different jobs, follow the return value to find out who misread it.
+**Check:** Find each quoted phrase in the scenario yourself, and drop any claim that quotes words that are not there.
+
+**Make it explain the output** (Object-Oriented Programming) · Technique: **Make it explain**, you learned this in Module 0
+
+```text
+Here is my Station class and the four lines my prints produced:
+[paste the class]
+[paste the four printed lines]
+
+For each line, explain which method Python used to make that text, and
+why. Which Python docs page says so?
+```
+
+**Check:** Print one Station, then a list of two, and see if its explanation matches what you get.
 
 **Prompt to understand** (Functions & Modular Programming) · Technique: **Prompt to understand**, you learned this in Module 0
 
 ```text
-Explain what it means to pass a function as an argument in Python. Use
-len and one made-up function, not my code. What is the difference between
-len and len("abc")? Which docs page explains it?
+Explain what self is in a Python method. Use a Dog class with a name
+and an age, not my code. Why would a method read a number from self
+instead of taking it as a parameter?
 ```
 
-**Check:** Run `print(len)` and `print(len("abc"))` yourself and check that the two printed lines match its story.
+**Check:** Change one station's bike count and call `needs_restock()` on two stations: only one answer should move.
+
+**Ask for tests and edge cases** (Collaboration) · Technique: **XML tags**, you learned this on Day 12
+
+```text
+<task>
+Give us 4 short dispatcher questions to test two attribute lists
+against. Do not pick a list for us, and do not write code.
+</task>
+
+<request>
+[paste the dispatcher's request]
+</request>
+
+<list_a>
+[paste one partner's list]
+</list_a>
+
+<list_b>
+[paste the other partner's list]
+</list_b>
+
+<output>
+For each question, name the attributes it needs. We decide which list
+can answer it.
+</output>
+```
+
+**Check:** Run each question against both lists together, and agree on one list you can each defend.
+=======
+**Make it explain the output** (Algorithmic Complexity (Big-O)) · Technique: **Make it explain**, you learned this in Module 0
+
+```text
+I counted comparisons for two versions of the same tap count on one
+day's log. Parallel lists: [your count]. Dictionary: [your count]. Rows in
+the log: [your row count].
+
+Explain why these two numbers grow differently as the log gets longer.
+Use my numbers, not a general rule.
+```
+
+**Check:** Ask it to predict both counts for 400 rows, then check its answer against your own arithmetic from Step 2.
 
 **Validate against your own work** (Control Flow & Loops) · Technique: **One-shot prompting**, you learned this on Day 5
 
 ```text
-Total the pounds per category for each made-up list of donation
-records. Answer in exactly this shape:
+A scan walks a list from the top and stops at the first match. For each
+case, tell me how many comparisons it makes. Answer in exactly this
+shape:
 
-Example: (Rice, Grains, 2), (Oats, Grains, 3) | Grains: 5
+Example: list A, B, C, find B | comparisons: 2 | found: yes
 
 Now do these:
-(Beans, Canned, 4), (Soup, Canned, 1.5), (Apples, Produce, 2)
-(Pears, Produce, 0.5)
+list K, L, M, N, find K
+list K, L, M, N, find N
+list K, L, M, N, find Z
 ```
 
-**Check:** Do the totals by hand first, then hand-count one category off the CSV and check your own printed total for it.
+**Check:** Work all three on paper first, then run your `scan_for()` on `taps[:4]` and compare all three answers.
 
-**Make it explain the output** (Functions & Modular Programming) · Technique: **Task, Context, Evidence, Output (TCEO)**, you learned this on Day 5
+**Prompt to understand** (AI Output Validation) · Technique: **Prompt to understand**, you learned this in Module 0
 
 ```text
-Task: Predict which of my functions a new request would change. Do not
-write code.
-
-Context: My donations report is four small functions, and run_pipeline
-calls them in order. The food bank now wants a by-date breakdown.
-
-Evidence:
-[paste your four docstrings]
-
-Output: One line per function: does it change, and why?
+Which Python types can JSON hold, and which can it not? Use a small
+made-up dictionary as the example, not my code. Name the docs page that
+lists the conversions.
 ```
 
-**Check:** After Step 4, compare its prediction with the functions you actually had to edit.
+**Check:** Find the conversion table on that docs page and check the type of the key that broke in Step 5 against it.
+
+**Spell out the spec** (Data Structures Selection) · Technique: **Task, Context, Evidence, Output (TCEO)**, you learned this on Day 5
+
+```text
+Task: Question my container choices. Do not write code.
+
+Context: I am counting taps per card and listing the unique stations
+from one day's transit log.
+
+Evidence: Here is each job, the container I picked for it, and why:
+[paste each job, your container, and your one-line reason]
+
+Output: Ask me 2 questions about how each job looks things up. Then
+name one job where my choice would stop being the right one.
+```
+
+**Check:** Answer its questions with your own numbers from Step 4, and keep any choice your numbers back up.
+>>>>>>> 0e7819fce6b2e27702fb116e10a4bab1f7bf8d60
 
 </details>
 
 ## The Data
 
-- **File:** `pantry_donations.csv` (CSV)
+<<<<<<< HEAD
+- **File:** `bike_stations.json` (JSON)
 - **Where it comes from:** Created for this challenge.
-- **Setup:** Put `pantry_donations.csv` in the same folder as your `one-job-at-a-time_STUDENT.py`, or edit `DATA_FILE` at the top to its path.
+- **Setup:** Put `bike_stations.json` in the same folder as your `meet-the-objects_STUDENT.py`, or edit `DATA_FILE` at the top to its path.
 
-Step 1 gives you `read_donations(path)`, which reads the file. Call it with `DATA_FILE` and it returns a list of strings, one record per line, with the header row and blank lines dropped. A `FileNotFoundError` means `DATA_FILE` does not point at the file yet.
+The top of your .py already reads the file for you. `stations` is a list with one dictionary per station. Open the file to see which fields each station holds. A `FileNotFoundError` means `DATA_FILE` does not point at the file yet.
+=======
+- **File:** `station_taps.csv` (CSV)
+- **Where it comes from:** Created for this challenge.
+- **Setup:** Put `station_taps.csv` in the same folder as your `pick-the-right-container_STUDENT.py`, or edit `DATA_FILE` at the top to its path.
+
+The top of your .py already reads the file for you. `header` is the first row and `taps` is every row after it. Each row is a list of strings. A `FileNotFoundError` means `DATA_FILE` does not point at the file yet.
+>>>>>>> 0e7819fce6b2e27702fb116e10a4bab1f7bf8d60
 
 **Before you write any code, open the file with your partner and answer these together:**
 
@@ -139,53 +278,99 @@ Step 1 gives you `read_donations(path)`, which reads the file. Call it with `DAT
 2. Which fields hold numbers, and which hold text?
 3. What already looks wrong, missing or inconsistent?
 
-## Day 1 (Module Day 11)
+<<<<<<< HEAD
+## Day 1 (Module Day 13)
 
-### Step 1: Write the Read-and-Validate Pair, Each With a Docstring
+### Step 1: Reproduce the Parallel-List Bug and Name the Wrong Stations
 
-1. **Read `read_donations()`.** It is given in full. Its docstring, the first line in triple quotes, names its one job.
-   - **New: `docstring`** is a string in triple quotes on a function's first line that says what the function does. `def total(): """Add up the pounds."""` documents `total()`. It's written for you in Step 1 of your .py; you'll write it yourself next time.
-   - **New: `.splitlines()`** splits text into a list of its lines. `"a\nb".splitlines()` gives `['a', 'b']`. It's written for you in Step 1 of your .py; you'll write it yourself next time.
-   - **New: `.strip()`** removes spaces from both ends of a string. `" rice ".strip()` gives `"rice"`. It's written for you in Step 1 of your .py; you'll write it yourself next time.
-2. **Write one function, `validate_donation(record)`,** with its own docstring, that returns a verdict and a reason. (`docstring` from Step 1; `return a, b` from *Validate, Catch, Keep Going*, Step 1)
-3. **Check the field count before any check that reads a field.** On a short row, every later field slides over one place. (`len()` from *Trace the Path*, Step 3)
-4. **Reject a blank category, then a pounds value `float()` cannot convert,** catching it with `except ValueError`. (`float()` from Day 8; `try/except` from Day 10)
-5. **Write one loop over the records** that appends usable ones to `valid` and prints the ID and reason for each rejection. (`.append()` from *Trace the Path*, Step 3)
+1. **Try `.pop(2)` on a short list of your own** and print the list before and after.
+   - **New: `.pop()`** removes the item at a position and hands it back. After `nums = [4, 7, 9]`, `nums.pop(1)` gives `7` and leaves `nums` as `[4, 9]`. It's written for you in Step 1 of your .py; you'll write it yourself next time.
+2. **Make two lists, `names` and `bikes`,** with one loop over `stations` that appends each station's `"name"` and `"bikes_available"`. (`.append()` from *Trace the Path*, Step 3; `dict["key"]` from Day 7)
+3. **Read the `names.pop(2)` line.** It removes the third station from `names` only, the way somebody tidying up at the end of a shift would.
+4. **Write one loop over `range(len(names))`** that prints each name beside the bike count at the same position. (`range()` from Day 1; `len()` from *Trace the Path*, Step 3)
+5. **Check the report against the file, station by station.** Nothing raises an error, so your eyes are the only check.
 
-*Work under `# Step 1` in `one-job-at-a-time_STUDENT.py`.*
+*Work under `# Step 1` in `meet-the-objects_STUDENT.py`.*
 
 **Answer in writing.** Type answer 1 as `#` comments under `# Step 1, answer 1:` in the .py, and so on:
 
-1. Before you code: what does one record hold, and which records already look wrong?
-2. Name three things your validator promises about each record it keeps.
+1. Describe the data file in two or three sentences. What is one record? Which fields are numbers, and which are text? What looks wrong?
+2. What `.pop(2)` removes, what it hands back, and what happens to the positions after it.
+3. Which stations got a bike count that was never theirs? Whose real count does nobody see?
+=======
+## Day 1 (Module Day 6)
+
+### Step 1: Write `scan_for()` and Count Its Comparisons for Three Tap IDs
+
+1. **Predict** how many comparisons a scan makes to find `T001`, `T040` and `T999`. A tap's row number is the number in its ID, and `T999` is not in the file.
+2. **Write one function, `scan_for(tap_id, records)`,** with one loop that goes through every row in `records`. (`def` from Day 3; `for` from Day 1)
+3. **Add 1 to `comparisons` for every row,** before you check it.
+4. **Return `comparisons` the moment `row[0]` equals `tap_id`.** The ID is the row's first field. (`row[0]` from *Trace the Path*, Step 1; `return` from Day 3)
+5. **Return `comparisons` after the loop too,** so a tap that is never found still reports its work.
+6. **Run the file** and compare the three printed counts with your predictions.
+
+*Work under `# Step 1` in `pick-the-right-container_STUDENT.py`.*
+
+**Answer in writing.** Type answer 1 as `#` comments under `# Step 1, answer 1:` in the .py, and so on:
+
+1. Before you run: your predicted counts for T001, T040 and T999, and how you got each.
+2. Which of the three counts should you plan around, and why?
+>>>>>>> 0e7819fce6b2e27702fb116e10a4bab1f7bf8d60
 
 <details>
 <summary>Stuck? Open this.</summary>
 
-Move your field-count check to the bottom of the validator and run it again. Compare the reason printed for `D017` with the one you got before, then read `D017`'s line in the file. Which reason is true?
+<<<<<<< HEAD
+Add a second loop that prints `stations[i]["name"]` and `stations[i]["bikes_available"]`. Line the two printouts up, find the first line where they disagree, then check every line after it.
 
 </details>
 
-### Step 2: Write `summarize_donations()` for the Category Breakdown Only
+### Step 2: Define the Station Class and Prove Two Instances Are Independent
 
-1. **Write the docstring first:** one sentence naming the function's one job. If it needs "and" twice, it is two jobs.
-2. **Make one dict, `by_category`,** that maps each category to its donation count and pounds, inside one loop over `valid_records`. (`dict` from Day 7; `float()` from Day 8)
-3. **Create a category's entry the first time it shows up,** before you add into it. (`not in` from *Trace the Path*, Step 3)
-4. **Add each record's pounds to `total_pounds`** in the same loop. No second pass. (`+=` from Day 5)
-5. **Return one dict** with the record count, `total_pounds` and `by_category`.
-6. **Put no validation inside it.** `validate_donation()` already did that job.
-7. **Run it** on `valid` and hand-check one category's pounds off the CSV. (`.items()` from Day 7)
+1. **Draft your own attribute list on paper, alone,** with the dispatcher's phrase beside each one. Then compare with your partner and agree on one list.
+2. **Write one class, `Station`,** with an `__init__` that takes `name` (text), `capacity` and `bikes_available` (whole numbers), plus any field your list keeps. (`class`, `__init__` and `self` from Day 13)
+3. **Write one method, `needs_restock()`,** that returns `True` when the station holds fewer bikes than a quarter of its capacity. Read both numbers from `self`, not from parameters.
+4. **Build one list, `fleet`,** with one loop that makes a `Station` from every record, passing any extra field you added.
+5. **Pick two stations whose `needs_restock()` answers match.** Print both, set one station's bike count to 0, and print both again. Exactly one answer should move.
 
-*Work under `# Step 2` in `one-job-at-a-time_STUDENT.py`.*
+*Work under `# Step 2` in `meet-the-objects_STUDENT.py`.*
 
 **Answer in writing.** Type answer 1 as `#` comments under `# Step 2, answer 1:` in the .py, and so on:
 
-1. Hand-count one category's pounds off the CSV. Which category, what did you get, and does it match your printed line?
+1. Your own list, made before you compared. Put the dispatcher's words beside each attribute.
+2. Where your two lists differed, what each of you argued, and which list you kept.
+3. Which field from the file you left out, and why the dispatcher does not need it.
+4. Why your two stations prove independence, with their answers before and after.
+=======
+`scan_for("T001", taps)` must return 1, and `scan_for("T999", taps)` must equal `len(taps)`. If `T001` comes back the same as `T999`, your `return` is not inside the `if`. If `T999` comes back 0, your counter only moves on a match, so move it above the `if`.
+
+</details>
+
+### Step 2: Print Scan Cost at 5 to 40 Rows, Then Count a Nested Pair Loop
+
+1. **Write every count down first** with its arithmetic: the scan at 5, 10, 20 and 40 rows, the pair loop on 40 rows, then both on 400 rows.
+2. **Read the given loop over `[5, 10, 20, 40]`.** It runs `scan_for("T999", ...)` on the first `size` rows. Inside it, print `size` and `worst`.
+   - **New: `[:n]`** (slicing) gives a new list holding the first `n` items. `[4, 7, 9][:2]` gives `[4, 7]`. It's written for you in Step 2 of your .py; you'll write it yourself next time.
+3. **Write one loop inside a loop** that pairs every tap with every tap, itself included, and adds 1 to `pairs` each time. (`nested loops` from Day 2)
+4. **Print the cost of both on 400 rows** using `len(taps) * 10`, since there is no bigger file.
+5. **Say each pattern in one sentence:** one for the scan, one for the pair loop.
+
+*Work under `# Step 2` in `pick-the-right-container_STUDENT.py`.*
+
+**Answer in writing.** Type answer 1 as `#` comments under `# Step 2, answer 1:` in the .py, and so on:
+
+1. Before you run: every count you expect, with the arithmetic beside it.
+2. The scan's pattern in one sentence, then the pair loop's, with no notation.
+>>>>>>> 0e7819fce6b2e27702fb116e10a4bab1f7bf8d60
 
 <details>
 <summary>Stuck? Open this.</summary>
 
-In a scratch file, run `d = {}` and then `d["grains"] += 1`, and read the error. Your loop needs a line that runs before the `+= 1` the first time a category shows up.
+<<<<<<< HEAD
+`self` is the Object the method was called on. Print `fleet[0].name` and `fleet[0].needs_restock()` and say which station `self` was. If your two stations already disagree before the change, pick another pair.
+=======
+Count a tiny pair loop by hand. List every `(a, b)` pair for 3 rows, then for 4 rows, and compare each pair count with its row count. Then run your nested loop on `taps[:3]` and `taps[:4]` to check.
+>>>>>>> 0e7819fce6b2e27702fb116e10a4bab1f7bf8d60
 
 </details>
 
@@ -193,57 +378,112 @@ In a scratch file, run `d = {}` and then `d["grains"] += 1`, and read the error.
 
 **Last 15 minutes, back together as a class. Bring:**
 
-- Share the one-sentence job of `summarize_donations()`. Is it really one job, or is there a quiet "and also"?
-- Explain how you created and tested `summarize_donations()`. Which category did you hand-count, and did it match?
-- How do `validate_donation()` and `summarize_donations()` split the work? Name one thing the summarizer can trust because of the validator.
+<<<<<<< HEAD
+- Name every station that got a bike count that was never its own, and the one real count nobody sees.
+- Explain how you created and tested `needs_restock()`. Which two stations did you check, and why could they prove anything?
+- Share one attribute you kept with the dispatcher's phrase behind it, and one field you left out.
 
 Be ready to answer **"why did you do it that way?"**
 
-## Day 2 (Module Day 12)
+## Day 2 (Module Day 14)
 
-### Step 3: Add `export_summary()` and `run_pipeline()`, Then Print Docstrings
+### Step 3: Add `__str__` and Find Out Which of Four Prints It Changes
 
-1. **Run `print(len)` and `print(len("abc"))`** in a scratch file and compare the two lines.
-   - **New: `passing a function`** means handing a function's name, without `()`, to another function that calls it later. If `apply(job, x)` returns `job(x)`, then `apply(len, "abc")` gives `3`. It's written for you in Step 3 of your .py; you'll write it yourself next time.
-2. **Write `export_summary(summary, path)`** with a docstring. It writes the dict to `path` as JSON and does nothing else. (`json.dump()` from Day 8; `with open()` from Day 1)
-3. **Write `run_pipeline(in_path, out_path, summarize)`** with a docstring. It reads, keeps the valid records, and exports `summarize(kept)`.
-4. **Use the `summarize` parameter** to call the summarizer. Do not write its name inside `run_pipeline`.
-5. **Run the given roll-call loop.** It prints each function's name and the first line of its docstring. (`.__name__` from *Pick the Right Container*, Step 6)
-   - **New: `.__doc__`** holds a function's docstring as text. If `total()` has the docstring `"Add up the pounds."`, then `total.__doc__` gives `'Add up the pounds.'`. It's written for you in Step 3 of your .py; you'll write it yourself next time.
+1. **Predict the shape of all four prints** before you run anything. The first two run before you add `__str__`. (`[:n]` from *Pick the Right Container*, Step 2)
+2. **Copy your `Station` class into this step** and add one method, `__str__()`, that returns text like `Grand Army Plaza: 6 of 48 bikes`. (`__str__` from Day 14; `f-strings` from Day 7)
+3. **Rebuild `fleet` from the new class,** right below it. Stations built from the old class keep the old behavior.
+4. **Run the file** and compare the four prints with your predictions.
 
-*Work under `# Step 3` in `one-job-at-a-time_STUDENT.py`.*
+*Work under `# Step 3` in `meet-the-objects_STUDENT.py`.*
 
 **Answer in writing.** Type answer 1 as `#` comments under `# Step 3, answer 1:` in the .py, and so on:
 
-1. What did `print(len)` and `print(len("abc"))` each print, and what do the parentheses do?
-2. Read the four printed docstring lines with your partner. Does any one need "and" twice?
+1. Before you run: the shape you expect from each of the four prints, in order.
+2. Which prediction was wrong, and which method does a list use instead of `__str__`?
+=======
+- Share which of your three `scan_for()` counts you would plan around, and why `T999` costs as much as `T040`.
+- Explain how you wrote and tested `scan_for()`. Which call did you check by hand first?
+- How did the scan and the pair loop each change when the rows went from 40 to 400?
+
+Be ready to answer **"why did you do it that way?"**
+
+## Day 2 (Module Day 7)
+
+### Step 3: Count Taps Per Card With Two Parallel Lists, and Their Comparisons
+
+1. **Predict the comparison count** before you write the loops.
+2. **Make two empty lists:** `card_ids` for each card in the order you first see it, and `tap_counts` for that card's count at the same position.
+3. **Write one loop over `taps`** that sets `card` to the row's card ID, `row[1]`, and `found` to `False`.
+4. **Inside it, write one loop over the positions in `card_ids`** that adds 1 to `comparisons` for every check. (`range()` from Day 1; `len()` from *Trace the Path*, Step 3)
+5. **On a match,** add 1 to `tap_counts` at that position, set `found` to `True`, and `break`. (`break` from Day 1)
+6. **With no match,** append the card to `card_ids` and `1` to `tap_counts`, so both lists stay the same length. (`.append()` from *Trace the Path*, Step 3)
+7. **Run it.** The given `busiest` line finds the card with the most taps.
+   - **New: `max()`** gives the largest item in a list. `max([3, 8, 5])` gives `8`. It's written for you in Step 3 of your .py; you'll write it yourself next time.
+   - **New: `.index()`** gives the position of the first matching item. `[3, 8, 5].index(8)` gives `1`. It's written for you in Step 3 of your .py; you'll write it yourself next time.
+
+*Work under `# Step 3` in `pick-the-right-container_STUDENT.py`.*
+
+**Answer in writing.** Type answer 1 as `#` comments under `# Step 3, answer 1:` in the .py, and so on:
+
+1. Before you run: how many comparisons do you expect?
+2. After: the real count, and why it is bigger than the number of rows.
+>>>>>>> 0e7819fce6b2e27702fb116e10a4bab1f7bf8d60
 
 <details>
 <summary>Stuck? Open this.</summary>
 
-In a scratch file, write `def shout(word): return word.upper()` and `def apply(job, value): return job(value)`, then run `print(apply(shout, "pantry"))`. Find the line where `shout` actually ran. `run_pipeline` takes its summarizer the same way.
+<<<<<<< HEAD
+Before you decide your `__str__` is broken, print `str(fleet[0])` and `repr(fleet[0])`. Compare each with what the list showed for that same station.
 
 </details>
 
-### Step 4: Swap In `summarize_by_day()` and Count the Functions You Edited
+### Step 4: Add `__repr__` and Print the Van List for You and the Dispatcher
 
-1. **Write `summarize_by_day(valid_records)`** with its own docstring. Same input and output shape as `summarize_donations()`, but a `"by_day"` dict keyed by the date in `parts[4]` replaces `"by_category"`.
-2. **Call the same `run_pipeline()`,** handing it `summarize_by_day` instead. (`passing a function` from Step 3)
-3. **Read `donation_summary.json` back** with `json.load()`, inside a `with open()` block, rather than trusting the dict in memory. (`json.load()` from Day 8)
-4. **Run the given prints:** the totals, then one line per date in order. (`sorted()` from *Pick the Right Container*, Step 4)
-5. **Count how many of your other functions you had to edit** for the swap.
+1. **Agree with your partner what each display method is for.** One reader wants the answer. The other wants to know which object they are holding.
+2. **Predict how many stations need a van** by comparing each `bikes_available` in the file with a quarter of its `capacity`.
+3. **Copy your class into this step** and add one method, `__repr__()`, that returns text like `Station('Grand Army Plaza', 6)`. (`__repr__` from Day 14)
+4. **Rebuild `fleet`, then build one list, `van_list`,** with one loop that appends every station whose `needs_restock()` returns `True`.
+5. **Run the two given prints:** the whole list first, then one station per line.
 
-*Work under `# Step 4` in `one-job-at-a-time_STUDENT.py`.*
+*Work under `# Step 4` in `meet-the-objects_STUDENT.py`.*
 
 **Answer in writing.** Type answer 1 as `#` comments under `# Step 4, answer 1:` in the .py, and so on:
 
-1. How many of your other functions did you edit for the swap? If any, what was the summarizer reaching into?
-2. Three dates show only 1 donation. Why, and what should the coordinator see?
+1. Before you run: how many stations land in `van_list`, and which method `print(van_list)` will use.
+2. What each display method is for, and who reads it.
+3. Which printout you would hand the dispatcher, and why.
+=======
+Count `C001`'s rows in the file by eye, then compare with `tap_counts[card_ids.index("C001")]`. If the totals are right but your comparison count differs from another group's, check whether your inner loop has a `break`.
+
+</details>
+
+### Step 4: Count Taps Per Card With a Dictionary, and Stations With a Set
+
+1. **Predict `lookups`** from the rule, not the file: a dictionary goes straight to a key.
+2. **Make one dictionary, `taps_by_card`,** that maps each card ID to its tap count, with one loop over `taps` that adds 1 to `lookups` per row. (`dict` and `in` from Day 7)
+3. **Make one set, `stations`,** and `.add()` each row's station, `row[2]`. Write no `if not in` check, because a set keeps only distinct values. (`set()` and `.add()` from Day 7)
+4. **Write one loop over `taps_by_card`** that counts the cards with more than 1 tap into `repeat_riders`.
+5. **Run it** and put `lookups` next to your Step 3 comparison count.
+   - **New: `sorted()`** gives a new list with the items in order. `sorted({"b", "a"})` gives `['a', 'b']`. It's written for you in Step 4 of your .py; you'll write it yourself next time.
+
+*Work under `# Step 4` in `pick-the-right-container_STUDENT.py`.*
+
+**Answer in writing.** Type answer 1 as `#` comments under `# Step 4, answer 1:` in the .py, and so on:
+
+1. Before you run: your `lookups` prediction and the rule behind it.
+2. Finish "As the Input Size grows..." for the parallel lists, then for the dictionary.
+3. For each container, name its job and how it finds what it needs. What would a list have cost you for `stations`?
+4. Which card explains the gap between distinct cards and repeat riders?
+>>>>>>> 0e7819fce6b2e27702fb116e10a4bab1f7bf8d60
 
 <details>
 <summary>Stuck? Open this.</summary>
 
-Right after `json.load`, add `print(reloaded.keys())` and compare it with the keys `summarize_by_day` returns. If they differ, the file came from a different summarizer than the one you passed in.
+<<<<<<< HEAD
+If `print(van_list)` still shows `object at 0x...`, print `repr(van_list[0])`. If that shows the address too, your `fleet` was built from the old class, so rebuild it below the new one.
+=======
+Count `C001`'s rows in the file by eye and compare with `taps_by_card["C001"]`. If `stations.add(row)` raises `TypeError: unhashable type: 'list'`, you added the whole row instead of one field.
+>>>>>>> 0e7819fce6b2e27702fb116e10a4bab1f7bf8d60
 
 </details>
 
@@ -251,14 +491,83 @@ Right after `json.load`, add `print(reloaded.keys())` and compare it with the ke
 
 **Last 15 minutes, back together as a class. Bring:**
 
-- Share how many of your other functions you edited for the swap. If any, what was the summarizer reaching into?
-- Explain how you created and tested `run_pipeline()`. How did you prove the JSON file held what you wrote?
-- How did `summarize_donations()` and `summarize_by_day()` answer two different questions through the same pipeline?
+<<<<<<< HEAD
+- Share your four Step 3 predictions, including the one that turned out wrong.
+- Explain how your two van-list printouts prove which method a list uses.
+- How did `__str__()` and `__repr__()` together serve both the dispatcher and you? Say who reads each one.
+=======
+- Share your parallel-lists comparison count and your Dictionary `lookups` count. If another group got different numbers, find where your loops differ.
+- Explain how `taps_by_card` and `stations` each find what they need without a scan.
+- How did the two counts together answer which container the agency should use? Start with "As the Input Size grows..."
+
+Be ready to answer **"why did you do it that way?"**
+
+## Day 3 (Module Day 8)
+
+### Step 5: Save the Summary as JSON and Read the TypeError a Set Causes
+
+*Expect this step to raise `TypeError`. That is the point, not a bug.*
+
+1. **Fill in the four `None` values** in `summary` from your Day 2 work. Keep `stations` a set for now.
+2. **Run the file** and read the whole error before you change anything. (`json.dumps()` from Day 8)
+3. **Name the key that broke and why,** in your own words, before you look anything up.
+4. **Put `#` in front of** the `json.dumps` line and the `print(text)` line so Step 6 can run.
+
+*Work under `# Step 5` in `pick-the-right-container_STUDENT.py`.*
+
+**Answer in writing.** Type answer 1 as `#` comments under `# Step 5, answer 1:` in the .py, and so on:
+
+1. The last line of the error, exactly as printed.
+2. Which key caused it, and why, in your own words.
+3. Did `about to serialize` print before the error? What does that tell you?
+
+<details>
+<summary>Stuck? Open this.</summary>
+
+The error names a type. Add `for key in summary: print(key, type(summary[key]))` above the `json.dumps` line and find the value whose type matches the message.
+
+</details>
+
+### Step 6: Write `tap_summary.json`, Reload It, and Check Which Types Survived
+
+1. **Change `summary["stations"]`** into a type JSON can hold. Keep the key, because the agency asked for it. (`sorted()` from Step 4)
+2. **Write `summary` to `tap_summary.json`** with `json.dump()` inside a `with open(..., "w")` block. (`json.dump()` from Day 8; `with open()` from Day 1)
+3. **Read it back into `reloaded`** with `json.load()` in a second `with open(...)` block. (`json.load()` from Day 8)
+4. **Open `tap_summary.json` in your editor** and read it. It is plain text.
+5. **Run the five given prints** and compare each type with the one you built on Day 2.
+   - **New: `.__name__`** on a type gives that type's name as text. `type([1, 2]).__name__` gives `list`. It's written for you in Step 6 of your .py; you'll write it yourself next time.
+
+*Work under `# Step 6` in `pick-the-right-container_STUDENT.py`.*
+
+**Answer in writing.** Type answer 1 as `#` comments under `# Step 6, answer 1:` in the .py, and so on:
+
+1. Can the overnight job get one card's count from this file without the raw log? How do you know?
+2. Which container survived the round trip, and which came back as something else?
+
+<details>
+<summary>Stuck? Open this.</summary>
+
+Print `type(stations)` next to `type(reloaded["stations"])`. Then run `reloaded["stations"].append("Union Sq")` and print its length. Would your Day 2 `stations` have let that happen?
+
+</details>
+
+### Share Out: Day 3
+
+**Last 15 minutes, back together as a class. Bring:**
+
+- Share the `TypeError` message and which key caused it, in your own words.
+- Explain how you fixed it, and how you proved `tap_summary.json` held what you wrote.
+- How did the round trip change `stations`, and what does the overnight job lose because of it?
+>>>>>>> 0e7819fce6b2e27702fb116e10a4bab1f7bf8d60
 
 Be ready to answer **"why did you do it that way?"**
 
 ## Submitting Your Work
 
-- Commit `one-job-at-a-time_STUDENT.py` (you may rename it `one-job-at-a-time.py`) to your own data challenge repo, inside your **Module 1** folder. Use one repo for the whole program, not a new repo per challenge.
+<<<<<<< HEAD
+- Commit `meet-the-objects_STUDENT.py` (you may rename it `meet-the-objects.py`) to your own data challenge repo, inside your **Module 1** folder. Use one repo for the whole program, not a new repo per challenge.
+=======
+- Commit `pick-the-right-container_STUDENT.py` (you may rename it `pick-the-right-container.py`) to your own data challenge repo, inside your **Module 1** folder. Use one repo for the whole program, not a new repo per challenge.
+>>>>>>> 0e7819fce6b2e27702fb116e10a4bab1f7bf8d60
 - On GitHub, open that file and copy the URL that points **directly at it**, not the repo root.
 - Paste that URL into the LMS as your submission.

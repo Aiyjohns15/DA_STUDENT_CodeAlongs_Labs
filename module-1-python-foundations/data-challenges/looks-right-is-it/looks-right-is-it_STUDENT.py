@@ -39,7 +39,7 @@ print("Rosa Alvarez, weekly hours:", weekly_hours(lines, "E101"))
 # Step 1, answer 3:
 #
 
-"""
+
 # Step 2: Trace the ZeroDivisionError Back to the Hand-Typed Staff List
 # TODO: run the file as given; note the last ID that printed
 # TODO: compare every ID in `staff` with the IDs in the CSV
@@ -58,8 +58,7 @@ staff = ["E101", "E102", "E103", "E106", "E105"]
 for emp_id in staff:
     hours = weekly_hours(lines, emp_id)
     days = days_worked(lines, emp_id)
-    print(emp_id, "| hours:", hours, "| days:", days,
-          "| average per day:", hours / days)
+    print(emp_id, "| hours:", hours, "| days:", days, "| average per day:", hours / days)
 
 # Step 2, answer 1:
 #
@@ -70,7 +69,7 @@ for emp_id in staff:
 
 
 # ===== Day 2 =====
-
+"""
 # Step 3: Find Why Four of the Five Weekly Hour Totals Are Wrong
 # TODO: add up Rosa's (E101) and Mei's (E103) hours by hand first
 # TODO: print("starting", emp, "total is", total) first in the outer loop
