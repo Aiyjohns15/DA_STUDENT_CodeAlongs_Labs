@@ -9,12 +9,13 @@ CHECKINS_FILE = "door_checkins.txt"  # edit the filepath with the data
 with open(DATA_FILE, newline="") as f:
     members = list(csv.DictReader(f))
 
+
 # Step 1: Write `find_linear()` to Return the Member and Its Comparisons
-def find_linear(members, member_id):
     # TODO: assign `comparisons` to 0
     # TODO: loop over `members`; add 1 to `comparisons` for every row
     # TODO: inside the loop, return row, comparisons on a member_id match
     # TODO: after the loop, return None, comparisons
+def find_linear(members, member_id):
     comparisons = 0
 <<<<<<< HEAD
     for member in members:
@@ -26,13 +27,15 @@ def find_linear(members, member_id):
 
 =======
     for row in members:
-        comparisons +=1 
-        if row["member_id"] == member_id:
+        comparisons += 1
+        if row["member_id"]== member_id:
             return row, comparisons
     return None, comparisons    
 >>>>>>> c9abd11 (updating code along)
 
-row, count = find_linear(members, "M1150")
+
+
+row,count = find_linear(members, "M1150")
 print("members in the directory:", len(members))
 print("found:", row["name"], "at", row["home_branch"])
 print("comparisons:", count)
@@ -55,25 +58,35 @@ linear_total = 0
 not_members = 0
 for member_id in swipes:
     row, comparisons = find_linear(members, member_id)
+<<<<<<< HEAD:module-1-python-foundations/data-challenges/lookups-matter/lookups-matter_STUDENT.py
     linear += comparisons
+=======
+    linear_total += comparisons
+>>>>>>> 723a1ef (fixing merge conflict):module-1-python-foundations/data-challenges/lookups-matter/lookups-matter_STUDENT_final.py
     if row is None:
         not_members +=1
         print(f"{member_id} | NOT A MEMBER | comparisons ; {comparisons}")
     else:
         print(f"{member_id} | {row['name']} | comparisons ; {comparisons}")
 
-"""print("swipes:", len(swipes), "| not members:", not_members)
+print("swipes:", len(swipes), "| not members:", not_members)
 print("linear total comparisons:", linear_total)
+<<<<<<< HEAD:module-1-python-foundations/data-challenges/lookups-matter/lookups-matter_STUDENT.py
 <<<<<<< HEAD
+=======
+>>>>>>> 723a1ef (fixing merge conflict):module-1-python-foundations/data-challenges/lookups-matter/lookups-matter_STUDENT_final.py
 print()
 # Step 2, answer 1:
 # The cost of the first 3 swipes are 4, 12, and 27. The sum is 43.
 # The cost for a nonmember is 312
+<<<<<<< HEAD:module-1-python-foundations/data-challenges/lookups-matter/lookups-matter_STUDENT.py
 =======
 """
 #Step 2, answer 1:
 #
 >>>>>>> c9abd11 (updating code along)
+=======
+>>>>>>> 723a1ef (fixing merge conflict):module-1-python-foundations/data-challenges/lookups-matter/lookups-matter_STUDENT_final.py
 # Step 2, answer 2:
 # The nonmember swipe costs the most bc the program had to run through the entire list
 
@@ -129,9 +142,13 @@ print("morning totals | linear:", linear_running, "| dict:", dict_running)
 
 # Step 4: Test an AI Speed Claim Against Your Totals and Write a Verdict
 # TODO: replace the text below with your AI's claim, word for word
+<<<<<<< HEAD:module-1-python-foundations/data-challenges/lookups-matter/lookups-matter_STUDENT.py
 ai_claim = "For a list of 312 members, a linear lookup can check up to 312 records to find a match, while a dictionary search can find a member by ID in approximately one lookup on average. 
 Linear search gets slower as the list grows, whereas dictionary search is faster for repeated lookups,
 although the dictionary requires an upfront cost to build."
+=======
+ai_claim = ""
+>>>>>>> 723a1ef (fixing merge conflict):module-1-python-foundations/data-challenges/lookups-matter/lookups-matter_STUDENT_final.py
 
 
 # TODO: unpack find_linear() for swipes[0] into `_, front_count`
