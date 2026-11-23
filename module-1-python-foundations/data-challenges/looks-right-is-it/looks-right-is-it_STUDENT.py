@@ -26,7 +26,7 @@ def weekly_hours(lines, emp_id):
     for row in lines[1:]:
         parts = row.split(",")
         if parts[0] == emp_id:
-            total = add_hours(total, parts[2])
+            total = add_hours(total, int (parts[3]))
     return total
 
 
@@ -58,7 +58,7 @@ staff = ["E101", "E102", "E103", "E106", "E105"]
 for emp_id in staff:
     hours = weekly_hours(lines, emp_id)
     days = days_worked(lines, emp_id)
-    print(emp_id, "| hours:", hours, "| days:", days, "| average per day:", hours / days)
+    print(emp_id, "| hours:", hours, "| days:", days, "| average per day:", hours/5)
 
 # Step 2, answer 1:
 #
@@ -69,7 +69,6 @@ for emp_id in staff:
 
 
 # ===== Day 2 =====
-"""
 # Step 3: Find Why Four of the Five Weekly Hour Totals Are Wrong
 # TODO: add up Rosa's (E101) and Mei's (E103) hours by hand first
 # TODO: print("starting", emp, "total is", total) first in the outer loop
@@ -139,4 +138,3 @@ print(f"TOTAL PAYROLL: ${payroll:,.2f}")
 #
 # Step 4, answer 3:
 #
-"""
